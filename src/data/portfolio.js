@@ -18,7 +18,7 @@ export const profile = {
   location: "Vadodara, Gujarat, India",
   email: "singhsangam1800@gmail.com",
   portfolio: "https://www.sangam18.in/",
-  resume: "/Sangam_Singh_Resume.pdf",
+  resume: "/Sangam_SDE.pdf",
   availability: "Open to software & AI opportunities",
 };
 
