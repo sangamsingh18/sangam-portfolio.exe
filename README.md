@@ -6,7 +6,7 @@
 
 A cinematic, single-page portfolio built as an **interactive documentary** — ten chapters that trace the journey from a computer science student to a **Software Developer & AI Engineer**, with real projects, live coding dashboards, and measurable outcomes.
 
-[![Live Site](https://img.shields.io/badge/🌐_Live_Site-sangam18.in-39FF88?style=for-the-badge)](https://sangam18.in)
+[![Live Site](https://img.shields.io/badge/🌐_Live_Site-sangam18.in-39FF88?style=for-the-badge)](https://www.sangam18.in)
 [![GitHub](https://img.shields.io/badge/GitHub-sangamsingh18-181717?style=for-the-badge&logo=github)](https://github.com/sangamsingh18)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sangam_Singh-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/sangam-singh-94a52633b)
 [![Codolio](https://img.shields.io/badge/Codolio-sangam_singh_-67E8FF?style=for-the-badge)](#)
@@ -197,7 +197,7 @@ npm run preview   # serve the production build locally
 
 ## 🔍 SEO & Performance
 
-- **Meta:** unique title + description, canonical `https://sangam18.in/`
+- **Meta:** unique title + description, canonical `https://www.sangam18.in/`
 - **Open Graph & Twitter Cards** with 1200×630 share image
 - **JSON-LD structured data** — connected `WebSite` + `Person` schema
 - **`sitemap.xml` + `robots.txt`** (`Allow: /`, no `noindex`)
@@ -229,7 +229,7 @@ npm run build
 # Keep at root: Sangam_Singh_Resume.pdf · og-image.png · robots.txt · sitemap.xml
 ```
 
-> Set `www.sangam18.in → sangam18.in` as a redirect in your host so the canonical URL is the single source of truth.
+> Use `www.sangam18.in` as the primary domain. The repository's `vercel.json` redirects `sangam18.in` → `www.sangam18.in`; both domains must be attached and verified in Vercel. Do not configure a conflicting reverse redirect.
 
 ---
 
