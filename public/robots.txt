@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sangam18.in/sitemap.xml
+Sitemap: https://www.sangam18.in/sitemap.xml
